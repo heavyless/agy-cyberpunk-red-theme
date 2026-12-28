@@ -1,0 +1,17 @@
+{
+  "name": "agy-cyberpunk-red-theme",
+  "displayName": "AGY Cyberpunk Red",
+  "description": "High-contrast obsidian black and neon crimson (#FF003C) cyberpunk color system and UI styling tokens for Antigravity.",
+  "version": "1.0.0",
+  "author": {
+    "name": "heavyless",
+    "url": "https://github.com/heavyless"
+  },
+  "repository": "https://github.com/heavyless/agy-cyberpunk-red-theme",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Apply the Cyberpunk Red palette tokens to my web app CSS",
+    "Generate a dark black-and-red SVG banner matching this theme",
+    "Check contrast ratios of my UI components against Cyberpunk Red tokens"
+  ]
+}
