@@ -1,0 +1,14 @@
+:root {
+  --agy-bg-primary: #050507;
+  --agy-bg-surface: #0B090E;
+  --agy-bg-elevated: #12060A;
+  --agy-border-subtle: #2A0D16;
+  --agy-border-accent: #FF003C;
+  --agy-accent-primary: #FF003C;
+  --agy-accent-bright: #FF2A55;
+  --agy-accent-muted: #990024;
+  --agy-text-primary: #F4F4F6;
+  --agy-text-secondary: #A1A1AA;
+  --agy-text-muted: #71717A;
+  --agy-glow-red: 0 0 18px rgba(255, 0, 60, 0.35);
+}
