@@ -1,0 +1,20 @@
+{
+  "name": "Cyberpunk Red",
+  "mode": "dark",
+  "colors": {
+    "bgPrimary": "#050507",
+    "bgSurface": "#0B090E",
+    "bgElevated": "#12060A",
+    "borderSubtle": "#2A0D16",
+    "borderAccent": "#FF003C",
+    "accentPrimary": "#FF003C",
+    "accentBright": "#FF2A55",
+    "accentMuted": "#990024",
+    "textPrimary": "#F4F4F6",
+    "textSecondary": "#A1A1AA",
+    "textMuted": "#71717A",
+    "statusSuccess": "#22C55E",
+    "statusWarn": "#F59E0B",
+    "statusError": "#FF003C"
+  }
+}
